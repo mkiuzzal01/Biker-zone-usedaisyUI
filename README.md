@@ -1,3 +1,9 @@
 # Biker-Zone Landing Page
 
 A responsive motorcycle showroom and e-commerce landing page built with HTML5, Tailwind CSS, DaisyUI, and Poppins typography.
+
+## Features
+- Responsive navigation bar with mobile drawer and login CTA
+- 4-slide hero bike carousel with DaisyUI controls
+- Featured Bikes showcase and 3-card Latest News grid
+- Client testimonials with star ratings and FAQ accordion
