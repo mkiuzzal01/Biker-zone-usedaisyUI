@@ -7,3 +7,7 @@ A responsive motorcycle showroom and e-commerce landing page built with HTML5, T
 - 4-slide hero bike carousel with DaisyUI controls
 - Featured Bikes showcase and 3-card Latest News grid
 - Client testimonials with star ratings and FAQ accordion
+
+## Tech Stack
+- HTML5 & CSS3 (`Poppins` Google Font)
+- Tailwind CSS & DaisyUI v4.6.0 (CDN)
