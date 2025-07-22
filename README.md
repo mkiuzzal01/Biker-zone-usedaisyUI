@@ -11,3 +11,8 @@ A responsive motorcycle showroom and e-commerce landing page built with HTML5, T
 ## Tech Stack
 - HTML5 & CSS3 (`Poppins` Google Font)
 - Tailwind CSS & DaisyUI v4.6.0 (CDN)
+
+## Project Structure
+- `index.html` — Responsive sections and inline Tailwind theme config
+- `style.css` — Font import and `.poppins` font helper
+- `images/` — Carousel bikes, news photos, client avatars, and icons
