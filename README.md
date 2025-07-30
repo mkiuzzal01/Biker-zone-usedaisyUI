@@ -16,3 +16,6 @@ A responsive motorcycle showroom and e-commerce landing page built with HTML5, T
 - `index.html` — Responsive sections and inline Tailwind theme config
 - `style.css` — Font import and `.poppins` font helper
 - `images/` — Carousel bikes, news photos, client avatars, and icons
+
+## Run Locally
+Open `index.html` in any modern web browser.
